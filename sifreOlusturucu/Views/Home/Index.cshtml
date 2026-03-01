@@ -1,0 +1,61 @@
+﻿@{
+    ViewData["Title"] = "Güvenli Şifre Oluşturucu";
+}
+
+<div class="container d-flex flex-column align-items-center justify-content-center min-vh-100">
+
+    <div class="generator-card shadow-lg">
+        <div class="header-content text-center mb-4">
+            <div class="logo-box mb-2">
+                <i class="bi bi-shield-lock-fill"></i>
+            </div>
+            <h1 class="fw-bold h4">Şifre <span class="text-cyan">Oluşturucu</span></h1>
+            <p class="text-muted small">Güçlü ve rastgele şifreler üretin.</p>
+        </div>
+
+        <div class="display-container mb-4">
+            <input type="text" id="passwordOutput" readonly placeholder="••••••••">
+            <button id="copyBtn" class="copy-trigger" title="Kopyala">
+                <i class="bi bi-clipboard-check"></i>
+            </button>
+        </div>
+
+        <div class="settings-stack">
+            <div class="setting-group mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="label-text">UZUNLUK</span>
+                    <span id="lenLabel" class="value-text text-cyan">16</span>
+                </div>
+                <input type="range" id="lenRange" min="8" max="40" value="16" class="modern-slider w-100">
+            </div>
+
+            <div class="options-grid mb-4">
+                <label class="check-box">
+                    <input type="checkbox" id="incUpper" checked>
+                    <div class="check-ui">ABC</div>
+                </label>
+                <label class="check-box">
+                    <input type="checkbox" id="incNumbers" checked>
+                    <div class="check-ui">123</div>
+                </label>
+                <label class="check-box">
+                    <input type="checkbox" id="incSymbols" checked>
+                    <div class="check-ui">#&!</div>
+                </label>
+            </div>
+
+            <button id="generateBtn" class="btn-primary-action">
+                <span>ŞİFRE OLUŞTUR</span>
+                <i class="bi bi-magic"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="mt-4 w-100 d-flex justify-content-center" style="max-width: 500px;">
+        <div class="w-100">
+            <script async="async" data-cfasync="false" src="https://pl28445097.effectivegatecpm.com/a22e19386520628ff1f3ef4fe4d149db/invoke.js"></script>
+            <div id="container-a22e19386520628ff1f3ef4fe4d149db"></div>
+        </div>
+    </div>
+
+</div>
